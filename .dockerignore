@@ -1,0 +1,9 @@
+.git
+.gitignore
+.gitattributes
+.venv
+**/__pycache__
+*.py[cod]
+.env*
+docs/
+test_extract_and_index_v8.py
